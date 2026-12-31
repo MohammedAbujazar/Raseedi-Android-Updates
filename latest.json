@@ -1,7 +1,7 @@
 {
   "package": "app.raseedi.seven",
-  "version": "7.0.0-beta.7",
-  "code": 26,
-  "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/5a29f3739bfa292f99a376b65c8ee3d55dc3ed24/versions/v7.0.0-beta.7/Raseedi-7.0.0-beta.7.apk",
-  "sha256": "ba75eb835dc5f4e7b4ed3bf6a51182b817dab75c357b059f08f9e213a1898249"
+  "version": "7.0.0-beta.8",
+  "code": 27,
+  "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/337281db17c6d6ed3f08508242cefce2c358477d/versions/v7.0.0-beta.8/Raseedi-7.0.0-beta.8.apk",
+  "sha256": "86395949dbbe67ce0a2c6d08bb0d92648374b9c4a3c1d1a76b16a074188ac073"
 }
