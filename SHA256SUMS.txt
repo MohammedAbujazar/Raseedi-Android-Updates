@@ -1,2 +1,3 @@
 ba75eb835dc5f4e7b4ed3bf6a51182b817dab75c357b059f08f9e213a1898249  versions/v7.0.0-beta.7/Raseedi-7.0.0-beta.7.apk
 86395949dbbe67ce0a2c6d08bb0d92648374b9c4a3c1d1a76b16a074188ac073  versions/v7.0.0-beta.8/Raseedi-7.0.0-beta.8.apk
+546ce0e80ffb27a40c3142c87e17d21841e821f3f5bf16d74b57b8910eb6f852  versions/v7.0.0-beta.9/Raseedi-7.0.0-beta.9.apk
