@@ -1,0 +1,25 @@
+{
+  "package": "app.raseedi.seven",
+  "version": "7.0.0-beta.12",
+  "code": 31,
+  "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/1bfadb9cfcaf9e2a92241ec7ce06c1784834c9a5/versions/v7.0.0-beta.12/Raseedi-7.0.0-beta.12.apk",
+  "sha256": "a1f4366c4ed7257f6e0d0ccbe3f6defe79a8aef22f8d509ade2a725484999e9b",
+  "bytes": 37709142,
+  "apks": {
+    "arm64-v8a": {
+      "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/1bfadb9cfcaf9e2a92241ec7ce06c1784834c9a5/versions/v7.0.0-beta.12/Raseedi-7.0.0-beta.12-arm64-v8a.apk",
+      "sha256": "1c4246d47ca438d2f77439aecf473a38303e27a2d13270fe4254eeb56ea754be",
+      "bytes": 17150779
+    },
+    "armeabi-v7a": {
+      "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/1bfadb9cfcaf9e2a92241ec7ce06c1784834c9a5/versions/v7.0.0-beta.12/Raseedi-7.0.0-beta.12-armeabi-v7a.apk",
+      "sha256": "cd4fc264c3f7ee45180991aff15ee70c9741034635c72d68a64bd6ff12306e29",
+      "bytes": 16367425
+    },
+    "x86_64": {
+      "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/1bfadb9cfcaf9e2a92241ec7ce06c1784834c9a5/versions/v7.0.0-beta.12/Raseedi-7.0.0-beta.12-x86_64.apk",
+      "sha256": "84d4b2db656d4759f84389880fcf98377770334f4489de9c5b51eaed8fbea85a",
+      "bytes": 17539758
+    }
+  }
+}
