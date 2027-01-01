@@ -1,0 +1,4 @@
+2d6f9a94803292ab74e9f0ca337fe06a12809e81cccbb6c0b50f06bdb9f7805c  Raseedi-7.0.0-beta.11-arm64-v8a.apk
+9dfbecef3af5485a33deed51affc253f3c6376817ffab865f5c8ab6ffc64922e  Raseedi-7.0.0-beta.11-armeabi-v7a.apk
+64cb4dea0113c64dbfcb1d687221cc1871a160f611251bbdf211e6186670a245  Raseedi-7.0.0-beta.11-x86_64.apk
+c3ac722e96f11317ef9a8e402dc61c1c312278ab4b7e0a33bd3fa46f07977f1b  Raseedi-7.0.0-beta.11.apk
