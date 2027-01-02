@@ -1,0 +1,18 @@
+{
+  "package": "app.raseedi.seven",
+  "version": "7.0.0-beta.16",
+  "code": 35,
+  "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/7519096c96f3ae26b85a62955285712ea5942730/versions/v7.0.0-beta.16/Raseedi-7.0.0-beta.16-x86_64.apk",
+  "sha256": "e06a3422ea11c4d9629974229a70bb55648f37bbf3ff9470b7181ed07a2bb7ae",
+  "bytes": 18362231,
+  "patches": [
+    {
+      "format": "RSD1",
+      "fromCode": 34,
+      "fromSha256": "a3140c21b9e351bd9aeba78133b58dd896ffa8380218e0acaa7ee3bf33f5afc5",
+      "apkUrl": "https://raw.githubusercontent.com/MohammedAbujazar/Raseedi-Android-Updates/7519096c96f3ae26b85a62955285712ea5942730/verification/v7.0.0-beta.16/beta16-test-delta.rsd",
+      "sha256": "3eb3e1a07f63ab4efbc359ecadcb40118a0ac89120f8b38d214683c8937d2cb8",
+      "bytes": 21200
+    }
+  ]
+}
